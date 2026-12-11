@@ -3,7 +3,7 @@
 
 namespace MavlinkConfig {
     // Налаштування зв'язку
-    const char* const DEFAULT_SERIAL_PORT = "/dev/ttyAMA0";
+    const char* const DEFAULT_SERIAL_PORT = "/dev/ttyV0";
     constexpr uint32_t BAUDRATE = 115200;
 
     // Параметри місії

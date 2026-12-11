@@ -11,7 +11,11 @@ find_package(Threads  REQUIRED)
 
 set(SOURCES
     src/main.cpp
-    src/SITLMavlinkVehicle.cpp
+    src/modules/ConnectionManager.cpp
+    src/modules/TelemetryManager.cpp
+    src/modules/FlightManager.cpp
+    src/MavlinkCore.cpp
+    src/MavlinkNavigator.cpp
     )
 
 # Додавання нашого виконуваного файлу
@@ -28,4 +32,5 @@ target_compile_definitions(takeoff_sitl PRIVATE MAVSDK_ENABLE_MAVLINK_C_API)
 target_include_directories(takeoff_sitl PRIVATE 
     "/home/mult/T1/MAVSDK/cpp/build/third_party/install/include"
     "${CMAKE_CURRENT_SOURCE_DIR}/include"
+    "${CMAKE_CURRENT_SOURCE_DIR}/include/modules"
 )

@@ -1,6 +1,6 @@
 #pragma once
-#include "IMavlinkVehicle.hpp"
-#include "SITLMavlinkVehicle.hpp"
+
+#include "MavlinkCore.hpp"
 #include <memory>
 
 
@@ -11,10 +11,10 @@ public:
         REAL_HARDWARE // На майбутнє для розширення архітектури
     };
 
-    static std::unique_ptr<IMavlinkVehicle> createVehicle(TargetType type) {
+    static std::unique_ptr<MavlinkCore> createVehicle(TargetType type) {
         switch (type) {
             case TargetType::SITL_DOCKER:
-                return std::make_unique<SITLMavlinkVehicle>();
+                return std::make_unique<MavlinkCore>();
             default:
                 return nullptr;
         }
