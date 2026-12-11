@@ -101,18 +101,4 @@ public:
 
     bool isArmed() const { return is_armed.load(); }
 
-    // 2. Базове керування та параметри (IMavlinkControl)
-    //bool setMode(uint32_t mode) override;
-    //bool armMotors() override;
-    //bool takeoff(float altitude) override;
-    //bool setParameter(const char* param_id, float value) override;
-
-    // 3. Навігація: локальна та GPS (IMavlinkNavigation)
-    //bool moveToLocalOffset(float north, float east, float down) override;
-    //bool isTargetReached(float target_n, float target_e, float tolerance = 1.5f) override;
-
-    //bool moveToGlobalWithAccel(int32_t lat, int32_t lon, float alt_relative, float max_speed, float accel) override;
-    //bool flyTowardsGlobalFast(int32_t target_lat, int32_t target_lon, float alt_relative, float speed_mps) override;
-    //bool patrolRoute(const std::vector<MavlinkConfig::GPS_Point>& route, float alt_relative, float speed_mps, int lap_count) override;
-    //bool isGlobalTargetReached(int32_t target_lat, int32_t target_lon, float tolerance_m = 3.0f) override;
 };
