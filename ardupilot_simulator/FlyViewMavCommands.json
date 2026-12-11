@@ -1,0 +1,20 @@
+{
+    "version": 1,
+    "fileType": "MavlinkActions",
+    "actions": [
+        {
+            "label": "Start C++ Autopilot",
+            "description": "Start the ./takeoff_sitl on the board Raspberry Pi",
+            "mavCmd": 31010,
+            "compId": 191,
+            "param1": 1.0
+        },
+        {
+            "label": "Stop C++ Autopilot",
+            "description": "Stop the ./takeoff_sitl on the board Raspberry Pi",
+            "mavCmd": 31010,
+            "compId": 191,
+            "param1": 2.0           
+        }
+    ]
+}
